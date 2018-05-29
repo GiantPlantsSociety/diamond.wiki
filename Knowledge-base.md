@@ -4,13 +4,17 @@
 * [carbon](https://github.com/graphite-project/carbon) - a Twisted daemon that listens for time-series data
 * [whisper](https://github.com/graphite-project/whisper) - a simple database library for storing time-series data (similar in design to RRD)
 * [graphite webapp](https://github.com/graphite-project/graphite-web) - A Django webapp that renders graphs on-demand using Cairo
+![Classic graphite implementation overview](https://raw.githubusercontent.com/graphite-project/graphite-web/master/webapp/content/img/overview.png)
 
 ## Extra:
 * [graphite-api](https://github.com/brutasse/graphite-api) - graphite-web, without the interface, just the rendering HTTP API
 * [ceres](https://github.com/graphite-project/ceres) - a time-series database format library (not actively maintained).
 
-![Classic graphite implementation overview](https://raw.githubusercontent.com/graphite-project/graphite-web/master/webapp/content/img/overview.png)
-
 # Perfomance implementations
+## Graphite stack in Golang
+* [carbon-relay-ng](https://github.com/graphite-ng/carbon-relay-ng) - fast carbon relay+aggregator, supports many aggregation functions and very flexible routing support.
+* [go-carbon](https://github.com/lomik/go-carbon) - Golang implementation of Graphite/Carbon server with classic architecture: Agent -> Cache -> Persister
+* [carbonapi](https://github.com/go-graphite/carbonapi) - a replacement graphite API server, supports a significant subset of graphite functions
+
 
 # Other replacements and side-projects
