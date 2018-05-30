@@ -32,4 +32,4 @@
 # Other replacements and side-projects
 
 # Links
-* [Graphite/Scaling(https://wikitech.wikimedia.org/wiki/Graphite/Scaling#performance:_revisit_aggregation_periods) - outdated, but there are some ideas for HA setup
+* [Graphite/Scaling](https://wikitech.wikimedia.org/wiki/Graphite/Scaling#performance:_revisit_aggregation_periods) - outdated, but there are some ideas for HA setup
