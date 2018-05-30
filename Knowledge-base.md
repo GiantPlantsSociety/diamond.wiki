@@ -10,7 +10,6 @@
 * [graphite-api](https://github.com/brutasse/graphite-api) - graphite-web, without the interface, just the rendering HTTP API
 * [ceres](https://github.com/graphite-project/ceres) - a time-series database format library (not actively maintained).
 
-
 # Perfomance implementations
 ## Graphite-ng stack in Golang
 * [carbon-relay-ng](https://github.com/graphite-ng/carbon-relay-ng) - fast carbon relay+aggregator, supports many aggregation functions and very flexible routing support.
@@ -26,5 +25,8 @@
 ## Extra in python
 * [Kenshin](https://github.com/douban/Kenshin) - a time-series database alternative to Graphite Whisper with 40x improvement in IOPS
 * [graphite-kenshin](https://github.com/douban/graphite-kenshin) - a plugin for using graphite-web with the kenshin-based storage backend.
+
+## Native
+* [carbon-c-relay](https://github.com/grobian/carbon-c-relay) - enhanced C implementation of Carbon relay, aggregator and rewriter
 
 # Other replacements and side-projects
