@@ -30,3 +30,6 @@
 * [carbon-c-relay](https://github.com/grobian/carbon-c-relay) - enhanced C implementation of Carbon relay, aggregator and rewriter
 
 # Other replacements and side-projects
+
+# Links
+* [Graphite/Scaling(https://wikitech.wikimedia.org/wiki/Graphite/Scaling#performance:_revisit_aggregation_periods) - outdated, but there are some ideas for HA setup
