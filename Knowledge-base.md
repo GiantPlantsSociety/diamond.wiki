@@ -31,5 +31,11 @@
 
 # Other replacements and side-projects
 
+# Protocols
+* Plaintext protocol TCP and UDP
+* (Pickle)[http://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-pickle-protocol] TCP and UDP
+* (Graphite-web Render api)[http://graphite.readthedocs.io/en/latest/render_api.html]
+* (Extra: tag support)[http://graphite.readthedocs.io/en/latest/tags.html]
+
 # Links
 * [Graphite/Scaling](https://wikitech.wikimedia.org/wiki/Graphite/Scaling#performance:_revisit_aggregation_periods) - outdated, but there are some ideas for HA setup
