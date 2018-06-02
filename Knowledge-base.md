@@ -42,3 +42,5 @@
 
 # Links
 * [Graphite/Scaling](https://wikitech.wikimedia.org/wiki/Graphite/Scaling#performance:_revisit_aggregation_periods) - outdated, but there are some ideas for HA setup
+* [Clustering Graphite with arthitecture](http://bitprophet.org/blog/2013/03/07/graphite/)
+* [The architecture of clustering Graphite](https://grey-boundary.io/the-architecture-of-clustering-graphite/)
