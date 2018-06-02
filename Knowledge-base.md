@@ -47,6 +47,11 @@
 
 # Protocols and formats
 
+## Formats
+* [metrics]
+* [metrics with tags support](http://graphite.readthedocs.io/en/latest/tags.html)
+* [events](http://graphite.readthedocs.io/en/latest/events.html)
+
 ## Protocols
 * [Line](http://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-plaintext-protocol) - [TCP](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L161-L179) and [UDP](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L182-L208)
 * [Pickle](http://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-pickle-protocol) - [TCP](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L210-L242)
@@ -59,11 +64,6 @@
 
 ## Extra protocols
 * [carbonapi internal protocols](https://github.com/go-graphite/protocol) - can be used for integration with carbonapi
-
-## Formats
-* [metrics]
-* [metrics with tags support](http://graphite.readthedocs.io/en/latest/tags.html)
-* [events](http://graphite.readthedocs.io/en/latest/events.html)
 
 # Links
 * [Graphite/Scaling](https://wikitech.wikimedia.org/wiki/Graphite/Scaling#performance:_revisit_aggregation_periods) - outdated, but there are some ideas for HA setup
