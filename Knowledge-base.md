@@ -62,8 +62,8 @@
 
 ## Formats
 * [metrics]
-* [tag support](http://graphite.readthedocs.io/en/latest/tags.html)
-* [event](http://graphite.readthedocs.io/en/latest/events.html)
+* [metrics with tags support](http://graphite.readthedocs.io/en/latest/tags.html)
+* [events](http://graphite.readthedocs.io/en/latest/events.html)
 
 # Links
 * [Graphite/Scaling](https://wikitech.wikimedia.org/wiki/Graphite/Scaling#performance:_revisit_aggregation_periods) - outdated, but there are some ideas for HA setup
