@@ -32,11 +32,13 @@
 # Other replacements and side-projects
 
 # Protocols
-* [Line plaintext](http://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-plaintext-protocol) TCP and UDP
-* [Pickle](http://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-pickle-protocol) TCP and UDP
+* [Line](http://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-plaintext-protocol) - [TCP](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L161-L179) and [UDP](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L182-L208)
+* [Pickle](http://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-pickle-protocol) - [TCP](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L210-L242)
+* [Cache protocol](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L245-L300)
 * [Carbon protobuf](https://github.com/graphite-project/carbon/commit/3bd8c75a80e37bbab4565c3f32d1a36ad449ddd6#diff-2d943f130bcf02f631e96878c6c69e63)
 * [Graphite-web Render api](http://graphite.readthedocs.io/en/latest/render_api.html)
 * [Extra: tag support](http://graphite.readthedocs.io/en/latest/tags.html)
+* [Extra: events support](http://graphite.readthedocs.io/en/latest/events.html)
 
 # Links
 * [Graphite/Scaling](https://wikitech.wikimedia.org/wiki/Graphite/Scaling#performance:_revisit_aggregation_periods) - outdated, but there are some ideas for HA setup
