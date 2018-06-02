@@ -30,6 +30,10 @@
 * [carbon-c-relay](https://github.com/grobian/carbon-c-relay) - enhanced C implementation of Carbon relay, aggregator and rewriter
 
 # Other replacements and side-projects
+* [influxgraph](https://github.com/InfluxGraph/influxgraph) - Graphite InfluxDB backend. InfluxDB storage finder/plugin for Graphite API
+* [Newts](https://github.com/OpenNMS/newts) - a time-series data store based on Apache Cassandra.
+* [grafana metrictank](https://github.com/grafana/metrictank) - Cassandra-backed, metrics2.0 based, multi-tenant timeseries database for Graphite and friends
+* [yandex graphouse](https://github.com/yandex/graphouse) - allows you to use ClickHouse as a Graphite storage.
 
 # Protocols and formats
 ## Protocols
