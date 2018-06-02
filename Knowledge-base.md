@@ -34,6 +34,14 @@
 * [Newts](https://github.com/OpenNMS/newts) - a time-series data store based on Apache Cassandra.
 * [grafana metrictank](https://github.com/grafana/metrictank) - Cassandra-backed, metrics2.0 based, multi-tenant timeseries database for Graphite and friends
 * [yandex graphouse](https://github.com/yandex/graphouse) - allows you to use ClickHouse as a Graphite storage.
+* [carbon-clickhouse](https://github.com/lomik/carbon-clickhouse) - graphite metrics receiver with ClickHouse as storage
+* [Cyanite](https://github.com/pyr/cyanite) - a daemon which provides services to store and retrieve timeseries data. It aims to serve as a drop-in replacement for Graphite/Graphite-web.
+* [therry](https://github.com/obfuscurity/therry) - simple service for searching Graphite metrics
+* [buckytools](https://github.com/jjneely/buckytools) - go implementation of useful tools for dealing with Graphite's Whisper DBs and Carbon hashing
+* [graphite-tools](https://github.com/linkslice/graphite-tools) - miscellaneous graphite tools
+* [polymur](https://github.com/jamiealquiza/polymur) - a fast carbon-relay with live routing controls + https Graphite forwarder
+* [cassabon](https://github.com/jeffpierce/cassabon) - carbon daemon using cassandra as the backend, implemented in Go
+
 
 # Protocols and formats
 ## Protocols
