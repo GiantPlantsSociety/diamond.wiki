@@ -49,7 +49,8 @@
 
 ## Formats
 * [metrics]
-* [metrics with tags support](http://graphite.readthedocs.io/en/latest/tags.html): carbon - metric;tag=value;... and [openmetrics](https://github.com/RichiH/OpenMetrics) - metric{tag="value",...}
+* [metrics with carbon tags support](http://graphite.readthedocs.io/en/latest/tags.html) - metric;tag=value;...
+* [metrics with openmetrics tags support](https://github.com/RichiH/OpenMetrics) - metric{tag="value",...}
 * [events](http://graphite.readthedocs.io/en/latest/events.html)
 
 ## Protocols
