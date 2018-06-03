@@ -57,6 +57,7 @@
 * [Pickle](http://graphite.readthedocs.io/en/latest/feeding-carbon.html#the-pickle-protocol) - [TCP](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L210-L242)
 * [Cache protocol aka CarbonLink](https://github.com/graphite-project/carbon/blob/master/lib/carbon/protocols.py#L245-L300)
 * [Carbon protobuf](https://github.com/graphite-project/carbon/commit/3bd8c75a80e37bbab4565c3f32d1a36ad449ddd6#diff-2d943f130bcf02f631e96878c6c69e63)
+* [Carbon AMQP](https://github.com/graphite-project/carbon/blob/master/lib/carbon/amqp_listener.py)
 
 ## Web API
 * [Metrics API](http://graphite-api.readthedocs.io/en/latest/api.html#the-metrics-api)
